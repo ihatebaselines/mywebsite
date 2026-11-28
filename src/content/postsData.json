@@ -1,5 +1,23 @@
 [
   {
+    "slug": "alma-asap",
+    "title": "ALMA<->ASAP: Beyond SwiftFox",
+    "date": "2026-11-28",
+    "category": "Research, AI",
+    "excerpt": "„El *alma* se tiñe del color de sus pensamientos.” <-> Marcus Aurelius. Am dat develop la ASAP, o nouă direcție dincolo de SwiftFox.",
+    "shortStory": "Am încercat ceva nou dincolo de SwiftFox: ASAP. Atașat e raportul complet cu grafice și diferențele dintre cele două.",
+    "cover": "/images/alma-ai.jpg",
+    "gallery": [
+      "/images/alma-ai.jpg"
+    ],
+    "pdfUrl": "/docs/ASAP_Triton_NSA_4096_Report.pdf",
+    "body": [
+      "„El *alma* se tiñe del color de sus pensamientos.” <-> Marcus Aurelius",
+      "lowkeyyyy am încercat ceva nou, mi-am dat seama că SwiftFox putea fi mult mai bun, așa că 😁 am dat develop la ASAP. Tot ce pot să arăt e poza de mai jos momentan 😲",
+      "Las mai jos documentul atașat cu graficele și diferențele dintre cele două. Încă e in the works<->vreau să fac maybe o generalizare și mai bună și poate găsesc o formulă și mai bună 💔 Momentan e destul de simplă formula, dar lowkey merge foarte bine, it was unexpected 🤯"
+    ]
+  },
+  {
     "slug": "dpit-2026",
     "title": "2nd Place at DpIT Academy 2026<->Team Thores",
     "date": "2026-11-05",

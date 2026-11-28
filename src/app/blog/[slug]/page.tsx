@@ -67,6 +67,26 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           </div>
         ) : null}
         <ArticleContent body={post.body} />
+        {post.pdfUrl ? (
+          <section className="article-resources" style={{ marginTop: "32px" }}>
+            <div className="section-head">
+              <div>
+                <span className="section-kicker">attached report</span>
+                <h2>ASAP vs SwiftFox<span className="title-period">.</span></h2>
+              </div>
+              <a className="text-link" href={post.pdfUrl} target="_blank" rel="noreferrer">
+                Open / Download PDF ↗
+              </a>
+            </div>
+            <div style={{ border: "1px solid var(--border)", borderRadius: "var(--radius)", overflow: "hidden", background: "var(--surface)" }}>
+              <iframe
+                src={post.pdfUrl}
+                title="Attached PDF Report"
+                style={{ width: "100%", height: "780px", border: "none", display: "block" }}
+              />
+            </div>
+          </section>
+        ) : null}
         {post.links?.length ? (
           <section className="article-resources">
             <div className="section-head">

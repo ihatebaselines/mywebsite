@@ -16,6 +16,7 @@ export type BlogPost = {
   gallery: string[];
   body: string[];
   links?: BlogPostLink[];
+  pdfUrl?: string;
 };
 
 import postsData from "./postsData.json";
