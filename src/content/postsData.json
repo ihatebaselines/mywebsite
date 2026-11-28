@@ -4,8 +4,8 @@
     "title": "ALMA<->ASAP: Beyond SwiftFox",
     "date": "2026-11-28",
     "category": "Research, AI",
-    "excerpt": "„El *alma* se tiñe del color de sus pensamientos.” <-> Marcus Aurelius. Am dat develop la ASAP, o nouă direcție dincolo de SwiftFox.",
-    "shortStory": "Am încercat ceva nou dincolo de SwiftFox: ASAP. Atașat e raportul complet cu grafice și diferențele dintre cele două.",
+    "excerpt": "„El *alma* se tiñe del color de sus pensamientos.” <-> Marcus Aurelius. Started developing ASAP, a new direction beyond SwiftFox.",
+    "shortStory": "Tried something new beyond SwiftFox: ASAP. Attached is the full report with charts and differences between the two.",
     "cover": "/images/alma-ai.jpg",
     "gallery": [
       "/images/alma-ai.jpg"
@@ -13,8 +13,8 @@
     "pdfUrl": "/docs/ASAP_Triton_NSA_4096_Report.pdf",
     "body": [
       "„El *alma* se tiñe del color de sus pensamientos.” <-> Marcus Aurelius",
-      "lowkeyyyy am încercat ceva nou, mi-am dat seama că SwiftFox putea fi mult mai bun, așa că 😁 am dat develop la ASAP. Tot ce pot să arăt e poza de mai jos momentan 😲",
-      "Las mai jos documentul atașat cu graficele și diferențele dintre cele două. Încă e in the works<->vreau să fac maybe o generalizare și mai bună și poate găsesc o formulă și mai bună 💔 Momentan e destul de simplă formula, dar lowkey merge foarte bine, it was unexpected 🤯"
+      "lowkeyyyy I tried something new, realized SwiftFox could be way better, so 😁 I started developing ASAP. All I can show for now is the image below 😲",
+      "Attached the full report below with all the charts and differences between the two. It’s still in the works<->I want to generalize it even further and hopefully find an even cleaner formula 💔 Right now the formula is pretty simple, yet it lowkey works ridiculously well, it was unexpected 🤯"
     ]
   },
   {
