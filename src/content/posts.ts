@@ -17,6 +17,7 @@ export type BlogPost = {
   body: string[];
   links?: BlogPostLink[];
   pdfUrl?: string;
+  draft?: boolean;
 };
 
 import postsData from "./postsData.json";
@@ -28,7 +29,7 @@ export function getPost(slug: string) {
 }
 
 export function getSortedPosts() {
-  return [...posts].sort(
+  return [...posts].filter((post) => !post.draft).sort(
     (first, second) =>
       new Date(second.date).getTime() - new Date(first.date).getTime(),
   );
